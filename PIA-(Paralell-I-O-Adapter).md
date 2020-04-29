@@ -45,3 +45,7 @@ STX	       PORTA  ; X to PORTA
 Results in:
 
 ![Result of example](http://i.epvpimg.com/93Luaab.png)
+
+## More
+
+The fully behavior can be seen [here](https://github.com/LinusCDE/6502-Emulator/blob/master/Lib6502/src/me/emu6502/lib6502/PIA.kt).
