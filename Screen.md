@@ -18,7 +18,7 @@ The program usually starts with an example that puts a white pixel into the midd
 
 Here is the same example with some additional descriptions.
 
-```
+```asm
 DRAW =       $F000  ; Location of subroutine
 X_POS =      #$50   ; = 80 (= 81th pixel)
 Y_POS =      #$3C   ; = 60 (= 61th pixel)
