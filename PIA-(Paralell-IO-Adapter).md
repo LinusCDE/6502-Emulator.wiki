@@ -40,7 +40,7 @@ RDYR =  	$D023	; indicates if new data is available
 LDA #$01	; A = Out ; B = In
 LDX #$11	; PORT A = 0 0 0 1 0 0 0 1
 
-STA DDR		; A to DDR
+STA DDR	; A to DDR
 STX PORTA	; X to PORTA
 ```
 
