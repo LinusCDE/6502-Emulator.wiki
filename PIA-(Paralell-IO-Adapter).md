@@ -35,7 +35,7 @@ When a port is written to, the corresponding ready bit for that port is set to i
 PORTA =	$D020
 PORTB =	$D021
 DDR =   $D022	; Pin mode
-RDY =  	$D023	; indicates if new data is available
+RDYR =  	$D023	; indicates if new data is available
 
 LDA #$01	; A = Out ; B = In
 LDX #$11	; PORT A = 0 0 0 1 0 0 0 1
