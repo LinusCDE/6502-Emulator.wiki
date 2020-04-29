@@ -16,7 +16,7 @@ DDR (`$02`)
 
 | 7  | 6  | 5  | 4  | 3  | 2  | 1         | 0         |
 |----|----|----|----|----|----|-----------|-----------|
-| NC | NC | NC | NC | NC | NC | Mode of A | Mode of B |
+| NC | NC | NC | NC | NC | NC | Mode of B | Mode of A |
 
 ## Writing and reading ports
 
