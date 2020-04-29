@@ -26,3 +26,21 @@ PORTA at `$00`
 PORTB at `$01`
 
 The ports can only be read when they are set to input/read. Otherwise they'll just appear to be 0x00.
+
+## Example
+
+```asm
+PORTA =	$D020
+PORTB =	$D021
+DDR =	       $D022	; Pin mode
+RDY =  	$D023	; Also available but of less importance
+
+LDA	       #$01	; A = Out ; B = In
+LDX	       #$11	; PORT A = 0 0 0 1 0 0 0 1
+
+STA 	       DDR    ; A to DDR
+STX	       PORTA  ; X to PORTA
+```
+
+Results in:
+![Result of example](http://i.epvpimg.com/93Luaab.png)
